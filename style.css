@@ -36,7 +36,7 @@ nav { display: flex; flex-wrap: wrap; column-gap: 1.75rem; padding-block: 1rem; 
 nav a { display: flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
 nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 nav .end { margin-left: auto; }
-h1 { margin: clamp(2.5rem, 7vw, 6rem) 0 clamp(1.75rem, 4vw, 3rem) -0.05em; font-size: min(22vw, 18.5rem); font-stretch: 112%; font-weight: 900; letter-spacing: -0.055em; line-height: 0.8; }
+h1 { margin: clamp(2.5rem, 7vw, 6rem) 0 clamp(1.75rem, 4vw, 3rem) -0.05em; font-size: min(29vw, 24rem); font-stretch: 112%; font-weight: 900; letter-spacing: -0.055em; line-height: 0.8; }
 .lead { max-width: 22ch; font-size: clamp(1.75rem, 4vw, 3rem); font-weight: 650; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
 .sub { max-width: 52ch; margin-top: 1.25rem; color: var(--soft); }
 
