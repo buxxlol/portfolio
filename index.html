@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>buxxlol: cybersecurity portfolio</title>
+<meta name="description" content="Security tools built by buxxlol, and 12 completed cybersecurity certificates.">
+<meta name="theme-color" content="#e4e9eb">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap intro">
+  <nav aria-label="Main">
+    <a href="#builds">Builds</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+    <a class="end" href="https://github.com/buxxlol">GitHub</a>
+  </nav>
+  <h1>buxxlol</h1>
+  <p class="lead">I build security tools that find the way in, then help close it.</p>
+  <p class="sub">Below are four builds, one finished and three in progress, and the 12 certificates I have completed.</p>
+</header>
+
+<main id="main">
+<section id="builds" aria-labelledby="builds-h">
+  <h2 id="builds-h" class="wrap">Builds</h2>
+
+  <article class="folder f1">
+    <p class="tab">Finished, version 0.1.0</p>
+    <div class="sheet"><div class="wrap">
+      <div class="top">
+        <h3>Ironloop</h3>
+        <p class="what">Finds the ways into your own Windows PC, Linux server or Discord bot, helps you close them, then checks they are closed.</p>
+      </div>
+      <figure>
+        <img id="demo" src="assets/ironloop-still.png" data-gif="assets/ironloop-demo.gif" width="1120" height="700" alt="Ironloop's dashboard in practice mode, on a made-up Windows PC. It has found 15 weaknesses, says which to fix first, and shows the route an attacker could take next.">
+        <figcaption>
+          <span>Practice mode, on a made-up PC</span>
+          <button id="play" class="btn" type="button" hidden>Play demo</button>
+        </figcaption>
+      </figure>
+      <dl>
+        <div><dt>The problem</dt><dd>Most people cannot tell which weakness on their own machine matters most, or whether a fix worked.</dd></div>
+        <div><dt>How it works</dt><dd>One part checks each way in. One joins the weaknesses into routes an attacker could take. One makes the fixes you approve. It then repeats the check, and undoes any fix that did not work.</dd></div>
+        <div><dt>Made with</dt><dd>Python with no other packages, PowerShell for Windows checks, and the public CISA KEV and EPSS lists to rank outdated apps.</dd></div>
+        <div><dt>Limits</dt><dd>It reads settings and files, and does not run real attacks. The fixes that change system settings have only been tested on practice machines and stand-ins.</dd></div>
+      </dl>
+      <a class="btn solid" href="https://github.com/buxxlol/ironloop">See Ironloop on GitHub</a>
+    </div></div>
+  </article>
+
+  <article class="folder f2">
+    <p class="tab">In progress</p>
+    <div class="sheet"><div class="wrap">
+      <div class="top">
+        <h3>Ironloop Guard</h3>
+        <p class="what">A Discord bot that stops one hacked staff account from wrecking a whole server.</p>
+      </div>
+      <dl>
+        <div><dt>The problem</dt><dd>Staff often hold powerful Discord permissions all the time. Anyone who steals their login gets those powers too.</dd></div>
+        <div><dt>How it works</dt><dd>Staff ask the bot instead of holding the powers themselves. Big actions need a passkey on a website outside Discord, and the biggest need two people. Accounts that suddenly do harm lose their roles.</dd></div>
+        <div><dt>Made with</dt><dd>JavaScript on Node.js, passkeys, and the Discord API.</dd></div>
+        <div><dt>Limits</dt><dd>It makes damage smaller, but cannot prevent all of it. It cannot stop the server owner's own account, or bring back deleted messages.</dd></div>
+      </dl>
+    </div></div>
+  </article>
+
+  <article class="folder f3">
+    <p class="tab">In progress</p>
+    <div class="sheet"><div class="wrap">
+      <div class="top">
+        <h3>Loupe</h3>
+        <p class="what">A Windows lab that runs untrusted Luau scripts in a sandbox and records what they do.</p>
+      </div>
+      <dl>
+        <div><dt>The problem</dt><dd>Reading an unknown script does not always show what it will do, and running it normally is a risk.</dd></div>
+        <div><dt>How it works</dt><dd>Scripts run inside a modified Luau engine with a simulated Roblox environment. The same run gives the same result every time, so you can step backwards and trace where a value came from.</dd></div>
+        <div><dt>Made with</dt><dd>C++ for the engine, Luau for the simulated environment, and JavaScript for reading the recordings.</dd></div>
+        <div><dt>Still to do</dt><dd>The engine and recorder come first. The desktop app around them is not built yet.</dd></div>
+      </dl>
+    </div></div>
+  </article>
+
+  <article class="folder f4">
+    <p class="tab">In progress</p>
+    <div class="sheet"><div class="wrap">
+      <div class="top">
+        <h3>Luaform</h3>
+        <p class="what">Protects Luau scripts from copying and tampering by compiling them for a custom virtual machine.</p>
+      </div>
+      <dl>
+        <div><dt>The problem</dt><dd>Luau scripts are easy to read, copy and change once someone else has the file.</dd></div>
+        <div><dt>How it works</dt><dd>It turns a script into instructions for a virtual machine that is different in every build. Changing the protected file breaks the keys it needs to run.</dd></div>
+        <div><dt>Made with</dt><dd>JavaScript, with its own parser and compiler. Tests run the original and the protected script, and compare what they print.</dd></div>
+        <div><dt>Limits</dt><dd>No script protection is permanent. This makes copying slower and harder, not impossible.</dd></div>
+      </dl>
+    </div></div>
+  </article>
+</section>
+
+<section id="certificates" class="wrap" aria-labelledby="certs-h">
+  <h2 id="certs-h">Certificates</h2>
+  <p class="sub">All 12 are completed.</p>
+  <fieldset>
+    <legend>Show</legend>
+    <label><input type="radio" name="topic" id="t-all" checked><span>All <b>12</b></span></label>
+    <label><input type="radio" name="topic" id="t-core"><span>Foundations <b>6</b></span></label>
+    <label><input type="radio" name="topic" id="t-attack"><span>Attack <b>2</b></span></label>
+    <label><input type="radio" name="topic" id="t-defend"><span>Defence <b>4</b></span></label>
+  </fieldset>
+  <ul class="certs">
+    <li class="core"><h3>Introduction to Cybersecurity</h3><p>Cisco</p></li>
+    <li class="core"><h3>Cybersecurity Essentials</h3><p>Cisco</p></li>
+    <li class="core"><h3>Cybersecurity Fundamentals</h3><p>IBM</p></li>
+    <li class="core"><h3>Introduction to Cyber Security</h3><p>Open University</p></li>
+    <li class="attack"><h3>Ethical Hacker</h3><p>Cisco</p></li>
+    <li class="attack"><h3>Web Security Academy</h3><p>PortSwigger</p></li>
+    <li class="defend"><h3>Junior Analyst Pathway</h3><p>Security Blue Team</p></li>
+    <li class="defend"><h3>Endpoint Security</h3><p>Cisco</p></li>
+    <li class="defend"><h3>Cyber Threat Management</h3><p>Cisco</p></li>
+    <li class="defend"><h3>Security Training</h3><p>Fortinet</p></li>
+    <li class="core"><h3>SC-900 Security Fundamentals</h3><p>Microsoft</p></li>
+    <li class="core"><h3>Certified in Cybersecurity (CC)</h3><p>ISC2</p></li>
+  </ul>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <dl>
+      <div><dt>Discord</dt><dd><span id="handle">opbytes</span> <button id="copy" class="btn" type="button" hidden>Copy username</button><span id="said" class="hide" role="status"></span></dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/buxxlol">buxxlol</a></dd></div>
+    </dl>
+  </div>
+</footer>
+</body>
+</html>
