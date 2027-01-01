@@ -51,7 +51,8 @@ h1 { margin: clamp(2.5rem, 7vw, 6rem) 0 clamp(1.75rem, 4vw, 3rem) -0.05em; font-
 .f2 { --along: 1; }
 .f3 { --paper: #14191c; --along: 2; --focus: #fff; color: #edf1f2; }
 .f4 { --paper: #ccd5d9; --along: 3; }
-.f4 .sheet { padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+.f5 { --along: 1; }
+.f5 .sheet { padding-bottom: clamp(3.5rem, 7vw, 6rem); }
 
 .top { display: grid; gap: 1.25rem 3rem; align-items: end; }
 .folder h3 { font-size: clamp(3rem, 9vw, 7rem); font-stretch: 88%; letter-spacing: -0.035em; line-height: 0.86; }

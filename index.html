@@ -25,7 +25,7 @@
   </nav>
   <h1>draco</h1>
   <p class="lead">I build security tools that you'll really need.</p>
-  <p class="sub">Below are four builds, one finished and three in progress, and the 12 certificates I have completed. I am also approved for Anthropic's Cyber Verification Program.</p>
+  <p class="sub">Below are five builds (one finished, one live and three in progress) and the 12 certificates I have completed. I am also approved for Anthropic's Cyber Verification Program.</p>
 </header>
 
 <main id="main">
@@ -114,6 +114,29 @@
         <div><dt>How it works</dt><dd>It turns a script into instructions for a virtual machine that is different in every build. Changing the protected file breaks the keys it needs to run.</dd></div>
         <div><dt>Made with</dt><dd>JavaScript, with its own parser and compiler. Tests run the original and the protected script, and compare what they print.</dd></div>
         <div><dt>Limits</dt><dd>No script protection is permanent. This makes copying slower and harder, not impossible.</dd></div>
+      </dl>
+    </div></div>
+  </article>
+
+  <article class="folder f5">
+    <p class="tab">Live, version 0.1.0</p>
+    <div class="sheet"><div class="wrap">
+      <div class="top">
+        <h3>Tenfour CAD</h3>
+        <p class="what">Dispatch, records, bodycams and staff tools for roleplay servers in the Roblox game Emergency Response: Liberty County.</p>
+      </div>
+      <figure>
+        <img src="assets/tenfour-still.webp" data-gif="assets/tenfour-demo.webp" width="1120" height="700" loading="lazy" alt="Tenfour CAD's dispatch screen for a made-up server called Demo County, with open calls, a 3D map and a list of units. In the demo, a crash is reported, the closest police unit is sent, it arrives, and the call is closed.">
+        <figcaption>
+          <span>Answering a 911 call, on a made-up server</span>
+          <button class="btn play" type="button" data-name="Tenfour" hidden>Play Tenfour demo</button>
+        </figcaption>
+      </figure>
+      <dl>
+        <div><dt>The problem</dt><dd>Roleplay servers need live calls, unit locations, records and staff tools in one place.</dd></div>
+        <div><dt>How it works</dt><dd>It reads live data from the game, puts calls and units on a 3D map, and suggests the closest unit. Members sign in with Discord, and one website can serve many servers.</dd></div>
+        <div><dt>Made with</dt><dd>JavaScript on Node.js, SQLite, Three.js for the map, and Electron for the in-game overlay.</dd></div>
+        <div><dt>Security</dt><dd>What people can see and do depends on their role. Each server's game key is encrypted when saved. Radio is never recorded, and saved bodycam clips are deleted after 5 days.</dd></div>
       </dl>
     </div></div>
   </article>
