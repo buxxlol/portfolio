@@ -40,10 +40,10 @@
         <p class="what">Finds the ways into your own Windows PC, Linux server or Discord bot, helps you close them, then checks they are closed.</p>
       </div>
       <figure>
-        <img id="demo" src="assets/ironloop-still.png" data-gif="assets/ironloop-demo.gif" width="1120" height="700" alt="Ironloop's dashboard in practice mode, on a made-up Windows PC. It has found 15 weaknesses, says which to fix first, and shows the route an attacker could take next.">
+        <img src="assets/ironloop-still.png" data-gif="assets/ironloop-demo.gif" width="1120" height="700" alt="Ironloop's dashboard in practice mode, on a made-up Windows PC. It has found 15 weaknesses, says which to fix first, and shows the route an attacker could take next.">
         <figcaption>
           <span>Practice mode, on a made-up PC</span>
-          <button id="play" class="btn" type="button" hidden>Play demo</button>
+          <button class="btn play" type="button" data-name="Ironloop" hidden>Play Ironloop demo</button>
         </figcaption>
       </figure>
       <dl>
@@ -63,6 +63,13 @@
         <h3>Ironloop Guard</h3>
         <p class="what">A Discord bot that stops one hacked staff account from wrecking a whole server.</p>
       </div>
+      <figure>
+        <img src="assets/guard-still.png" data-gif="assets/guard-demo.gif" width="1120" height="700" loading="lazy" alt="Ironloop Guard's website with a made-up Discord server. In the demo, a stolen staff account deletes every channel without the guard, and is stopped with it. It then shows the dashboard, freezing the server, and spotting a scam message.">
+        <figcaption>
+          <span>A hacked staff account, on a made-up server</span>
+          <button class="btn play" type="button" data-name="Guard" hidden>Play Guard demo</button>
+        </figcaption>
+      </figure>
       <dl>
         <div><dt>The problem</dt><dd>Staff often hold powerful Discord permissions all the time. Anyone who steals their login gets those powers too.</dd></div>
         <div><dt>How it works</dt><dd>Staff ask the bot instead of holding the powers themselves. Big actions need a passkey on a website outside Discord, and the biggest need two people. Accounts that suddenly do harm lose their roles.</dd></div>
@@ -95,6 +102,13 @@
         <h3>Luaform</h3>
         <p class="what">Protects Luau scripts from copying and tampering by compiling them for a custom virtual machine.</p>
       </div>
+      <figure>
+        <img src="assets/luaform-still.png" data-gif="assets/luaform-demo.gif" width="1120" height="700" loading="lazy" alt="A readable Luau shop script. In the demo, it is dropped into Luaform and comes back as an unreadable file for players and a separate file for the server, which keeps the prices.">
+        <figcaption>
+          <span>Protecting a made-up shop script</span>
+          <button class="btn play" type="button" data-name="Luaform" hidden>Play Luaform demo</button>
+        </figcaption>
+      </figure>
       <dl>
         <div><dt>The problem</dt><dd>Luau scripts are easy to read, copy and change once someone else has the file.</dd></div>
         <div><dt>How it works</dt><dd>It turns a script into instructions for a virtual machine that is different in every build. Changing the protected file breaks the keys it needs to run.</dd></div>

@@ -1,12 +1,13 @@
-const demo = document.querySelector("#demo");
-const play = document.querySelector("#play");
-const still = demo.getAttribute("src");
-play.hidden = false;
-play.addEventListener("click", () => {
-  const start = demo.getAttribute("src") === still;
-  demo.src = start ? demo.dataset.gif : still;
-  play.textContent = start ? "Stop demo" : "Play demo";
-});
+for (const play of document.querySelectorAll(".play")) {
+  const demo = play.closest("figure").querySelector("img");
+  const still = demo.getAttribute("src");
+  play.hidden = false;
+  play.addEventListener("click", () => {
+    const start = demo.getAttribute("src") === still;
+    demo.src = start ? demo.dataset.gif : still;
+    play.textContent = `${start ? "Stop" : "Play"} ${play.dataset.name} demo`;
+  });
+}
 
 const copy = document.querySelector("#copy");
 const said = document.querySelector("#said");
