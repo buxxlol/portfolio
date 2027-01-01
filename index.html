@@ -25,7 +25,7 @@
   </nav>
   <h1>draco</h1>
   <p class="lead">I build security tools that you'll really need.</p>
-  <p class="sub">Below are five builds (one finished, one live and three in progress) and the 12 certificates I have completed. I am also approved for Anthropic's Cyber Verification Program.</p>
+  <p class="sub">Below are five builds, three working and two in progress, and the 12 certificates I have completed. I am also approved for Anthropic's Cyber Verification Program.</p>
 </header>
 
 <main id="main">
@@ -80,17 +80,24 @@
   </article>
 
   <article class="folder f3">
-    <p class="tab">In progress</p>
+    <p class="tab">Working, version 1.3.2</p>
     <div class="sheet"><div class="wrap">
       <div class="top">
         <h3>Loupe</h3>
         <p class="what">A Windows lab that runs untrusted Luau scripts in a sandbox and records what they do.</p>
       </div>
+      <figure>
+        <img src="assets/loupe-still.png" data-gif="assets/loupe-demo.gif" width="1120" height="700" loading="lazy" alt="Loupe's start screen, where you open a script. In the demo, a protected sample script runs in the sandbox, every step is recorded, readable code is rebuilt from it, and a check finds no difference between the two.">
+        <figcaption>
+          <span>Opening up a protected sample script</span>
+          <button class="btn play" type="button" data-name="Loupe" hidden>Play Loupe demo</button>
+        </figcaption>
+      </figure>
       <dl>
         <div><dt>The problem</dt><dd>Reading an unknown script does not always show what it will do, and running it normally is a risk.</dd></div>
         <div><dt>How it works</dt><dd>Scripts run inside a modified Luau engine with a simulated Roblox environment. The same run gives the same result every time, so you can step backwards and trace where a value came from.</dd></div>
         <div><dt>Made with</dt><dd>C++ for the engine, Luau for the simulated environment, and JavaScript for reading the recordings.</dd></div>
-        <div><dt>Still to do</dt><dd>The engine and recorder come first. The desktop app around them is not built yet.</dd></div>
+        <div><dt>Limits</dt><dd>A match in its checks is strong evidence, not proof. Some heavily protected scripts are only partly recovered.</dd></div>
       </dl>
     </div></div>
   </article>
